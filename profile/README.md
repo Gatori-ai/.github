@@ -36,6 +36,15 @@ Each project is a folder you clone and run on your own computer, or hand to your
 
 **[Funnel & Ecosystem Map](https://github.com/Gatori-ai/funnel-ecosystem-map).** Describe a funnel or a whole business in plain words and get a map of it: content, offers, people, systems and the paths between them. Every card and arrow stays editable, by hand or by asking.
 
+<a href="https://github.com/Gatori-ai/carousel-maker">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="cards/carousel-maker-night.png">
+    <img src="cards/carousel-maker.png" alt="Carousel Maker" width="100%">
+  </picture>
+</a>
+
+**[Carousel Maker](https://github.com/Gatori-ai/carousel-maker).** Give it one idea and get an Instagram carousel: the slides written in your voice, drawn as images in your colors, and a caption to go under them. It checks the copy before you see it, and you post it yourself.
+
 ## Learn to build with it
 
 [Gatori.ai](https://gatori.ai) is where Nathaniel Solace teaches people to build their own tools with AI.
