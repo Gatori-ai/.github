@@ -45,6 +45,15 @@ Give your AI agent a project's link and it sets the project up on your own compu
 
 **[Carousel Maker](https://github.com/Gatori-ai/carousel-maker).** Give it one idea and get an Instagram carousel: the slides written in your voice, drawn as images in your colors, and a caption to go under them. It checks the copy before you see it, and you post it yourself.
 
+<a href="https://github.com/Gatori-ai/motion-library">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="cards/motion-library-night.png">
+    <img src="cards/motion-library.png" alt="Motion Library" width="100%">
+  </picture>
+</a>
+
+**[Motion Library](https://github.com/Gatori-ai/motion-library).** Your AI agent builds your own bank of motion graphic templates for your videos, in your style and in both 16:9 and 9:16: twelve to start, then more each round from your Keep and Cut marks, until you have a hundred.
+
 <a href="https://github.com/Gatori-ai/digital-book-maker">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="cards/digital-book-maker-night.png">
