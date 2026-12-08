@@ -13,6 +13,8 @@ const repos = [
   { repo: 'funnel-ecosystem-map', t: 'Funnel & Ecosystem Map', s: 'Describe your business. Get a map you can edit.' },
   { repo: 'embed-anywhere', t: 'Embed Anywhere', s: 'Your agent puts your page on any site builder, and checks it.' },
   { repo: 'carousel-maker', t: 'Carousel Maker', s: 'One idea in. Slides and a caption out.', banner: true },
+  { repo: 'motion-library', t: 'Motion Library', s: 'Build your own motion graphic templates, round by round.', banner: true },
+  { repo: 'digital-book-maker', t: 'Digital Book Maker', s: 'Your notes in. An illustrated book out.', banner: true },
 ];
 // node brand/render.mjs <repo> renders that repo's images only and leaves the others as they are.
 const only = process.argv[2];

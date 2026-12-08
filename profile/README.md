@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-Each project is a folder you clone and run on your own computer, or hand to your AI agent. Your files stay with you. Every one is MIT licensed.
+Give your AI agent a project's link and it sets the project up on your own computer. Your files stay with you. Every one is MIT licensed.
 
 ## Projects
 
@@ -44,6 +44,15 @@ Each project is a folder you clone and run on your own computer, or hand to your
 </a>
 
 **[Carousel Maker](https://github.com/Gatori-ai/carousel-maker).** Give it one idea and get an Instagram carousel: the slides written in your voice, drawn as images in your colors, and a caption to go under them. It checks the copy before you see it, and you post it yourself.
+
+<a href="https://github.com/Gatori-ai/digital-book-maker">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="cards/digital-book-maker-night.png">
+    <img src="cards/digital-book-maker.png" alt="Digital Book Maker" width="100%">
+  </picture>
+</a>
+
+**[Digital Book Maker](https://github.com/Gatori-ai/digital-book-maker).** Give your AI agent your notes, a transcript or an idea and get an illustrated online book: chapters in your voice, your colors, a picture for each chapter, a PDF, and a link when you want one.
 
 ## Learn to build with it
 
