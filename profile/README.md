@@ -72,6 +72,51 @@ Give your AI agent a project's link and it sets the project up on your own compu
 
 **[Idea Tester](https://github.com/Gatori-ai/idea-tester).** Tell your AI agent an idea and it answers five hard questions about it, gives one straight verdict (build it, shrink it, park it or drop it), and sets a test you can run within seven days.
 
+<a href="https://github.com/Gatori-ai/site-editor-kit">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="cards/site-editor-kit-night.png">
+    <img src="cards/site-editor-kit.png" alt="Site Editor Kit" width="100%">
+  </picture>
+</a>
+
+**[Site Editor Kit](https://github.com/Gatori-ai/site-editor-kit).** Click any words, pictures or colors on your own website and change them yourself. Your AI agent sets it up on your computer or on your live site, and a one-word fix no longer needs a chat.
+
+<a href="https://github.com/Gatori-ai/preview-kit">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="cards/preview-kit-night.png">
+    <img src="cards/preview-kit.png" alt="Preview Kit" width="100%">
+  </picture>
+</a>
+
+**[Preview Kit](https://github.com/Gatori-ai/preview-kit).** Add `?preview` to any page your AI agent built and try fonts, colors and shapes on it live. Copy the settings you like and your agent writes them into the page for good.
+
+<a href="https://github.com/Gatori-ai/design-guard">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="cards/design-guard-night.png">
+    <img src="cards/design-guard.png" alt="Design Guard" width="100%">
+  </picture>
+</a>
+
+**[Design Guard](https://github.com/Gatori-ai/design-guard).** Twenty-five design rules your AI agent reads before it designs anything, and a check that names every AI-looking habit in a finished page with the fix for each.
+
+<a href="https://github.com/Gatori-ai/launch-check">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="cards/launch-check-night.png">
+    <img src="cards/launch-check.png" alt="Launch Check" width="100%">
+  </picture>
+</a>
+
+**[Launch Check](https://github.com/Gatori-ai/launch-check).** Your AI agent says the site is live. This visits it and proves it: every link, picture, form and share preview, with a plain report of what to fix.
+
+<a href="https://github.com/Gatori-ai/plain-talk">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="cards/plain-talk-night.png">
+    <img src="cards/plain-talk.png" alt="Plain Talk" width="100%">
+  </picture>
+</a>
+
+**[Plain Talk](https://github.com/Gatori-ai/plain-talk).** One file that makes your AI agent answer in short, clear sentences, with the answer first and no padding. Works in Claude Code, Codex, Cursor and chat apps.
+
 ## Learn to build with it
 
 [Gatori.ai](https://gatori.ai) is where Nathaniel Solace teaches people to build their own tools with AI.
