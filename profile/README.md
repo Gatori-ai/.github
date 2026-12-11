@@ -63,6 +63,15 @@ Give your AI agent a project's link and it sets the project up on your own compu
 
 **[Digital Book Maker](https://github.com/Gatori-ai/digital-book-maker).** Give your AI agent your notes, a transcript or an idea and get an illustrated online book: chapters in your voice, your colors, a picture for each chapter, a PDF, and a link when you want one.
 
+<a href="https://github.com/Gatori-ai/idea-tester">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="cards/idea-tester-night.png">
+    <img src="cards/idea-tester.png" alt="Idea Tester" width="100%">
+  </picture>
+</a>
+
+**[Idea Tester](https://github.com/Gatori-ai/idea-tester).** Tell your AI agent an idea and it answers five hard questions about it, gives one straight verdict (build it, shrink it, park it or drop it), and sets a test you can run within seven days.
+
 ## Learn to build with it
 
 [Gatori.ai](https://gatori.ai) is where Nathaniel Solace teaches people to build their own tools with AI.
